@@ -1,0 +1,70 @@
+```{r}
+data<-"2024-02-10"
+class("2024-02-10")
+#convert to date
+data <-as.date(2024-02-10)
+data
+class(2024-02-10)
+```
+```{r}
+date<- "26-05-2026"
+```
+
+
+```{r}
+class(26-05-2026)
+data <-as.Date(data,"%d-%m-%Y")
+data
+class("26-05-2026")
+```
+
+```{r}
+Data <- "05-26-2026"
+
+# Convert to Date object
+date_obj <- as.Date(Data, format = "%m-%d-%Y")
+# View the result
+print(date_obj)
+print(class(date_obj))
+```
+```{r}
+Data <- "2024-15-10"
+
+# Convert to Date object
+date_obj <- as.Date("2024-15-10", format = "%Y-%m-%d")
+
+# View the result
+print(date_obj)
+print(class(date_obj))
+```
+```{r}
+Data <- "Jan-10-2025"
+
+date_obj <- as.Date(Data, format = "%b-%d-%Y")
+
+print(paste("Original string:", Data))
+print(paste("Converted date:", date_obj))
+print(class(date_obj))
+```
+
+```{r}
+vect1 <- c(55,750,100,250,22,66,76,50)
+#print vector
+print(vect1)
+#show the number of elements in a vector
+print(paste("No of elements in vector is",length(vect1))
+#print vector data type
+print(class(vect1))
+```
+
+```{r}
+install.packages("ggplot2")
+```
+```{r}
+#column chart
+#Total sales by Year
+sales %>%
+  group_by(year)%>%
+  summarize(rev=sum(revenue))
+```
+
